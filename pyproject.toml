@@ -1,0 +1,18 @@
+[project]
+name = "bentoml-tuto"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "RachedNaguez",email = "rachednaguez9@gmail.com"}
+]
+requires-python = ">=3.13"
+dependencies = [
+    "bentoml (>=1.4.37,<2.0.0)",
+    "scikit-learn (>=1.8.0,<2.0.0)",
+    "numpy (>=2.4.4,<3.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

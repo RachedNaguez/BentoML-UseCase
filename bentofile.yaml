@@ -1,0 +1,11 @@
+service: "service:IrisService"
+labels:
+  owner: "rachednaguez"
+  project: "iris_classifier"
+include:
+  - "*.py"
+python:
+  packages:
+    - scikit-learn
+    - numpy
+    - bentoml
